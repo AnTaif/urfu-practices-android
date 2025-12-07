@@ -21,6 +21,8 @@ import github.antaif.urfupractices.leaderboard.presentation.screen.LeaderboardSc
 import github.antaif.urfupractices.navigation.Route
 import github.antaif.urfupractices.navigation.Routes
 import github.antaif.urfupractices.navigation.TopLevelBackStack
+import github.antaif.urfupractices.profile.presentation.screen.EditProfileScreen
+import github.antaif.urfupractices.profile.presentation.screen.ProfileScreen
 import org.koin.java.KoinJavaComponent.inject
 
 @Composable
@@ -61,6 +63,12 @@ fun MainScreen() {
                 }
                 entry<Routes.RaceSchedule> {
                     CenteredTextScreen("Расписание гонок")
+                }
+                entry<Routes.Profile> {
+                    ProfileScreen()
+                }
+                entry<Routes.EditProfile> {
+                    EditProfileScreen()
                 }
             }
         )
